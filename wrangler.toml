@@ -2,8 +2,9 @@ name = "emotional-ocean"
 main = "workers/index.ts"
 compatibility_date = "2024-11-01"
 
-[site]
-bucket = "./dist/client"
+[assets]
+directory = "./dist/client"
+binding = "ASSETS"
 
 [[kv_namespaces]]
 binding = "ECOLOGY_KV"
