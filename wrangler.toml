@@ -1,0 +1,13 @@
+name = "emotional-ocean"
+main = "workers/index.ts"
+compatibility_date = "2024-11-01"
+
+[site]
+bucket = "./dist/client"
+
+[[kv_namespaces]]
+binding = "ECOLOGY_KV"
+id = "3d63540b8fac417ab630c5c9c7c845d3"
+
+[ai]
+binding = "AI"
